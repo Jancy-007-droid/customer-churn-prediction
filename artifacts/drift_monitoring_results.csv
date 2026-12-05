@@ -1,0 +1,5 @@
+Feature,PSI,Drift Status
+SeniorCitizen,0.0,No significant drift
+tenure,0.005827317422117588,No significant drift
+MonthlyCharges,0.015876864810022134,No significant drift
+TotalCharges,0.017579338943781643,No significant drift
