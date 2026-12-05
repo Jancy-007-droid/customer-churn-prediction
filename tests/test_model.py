@@ -75,3 +75,15 @@ def test_missing_numeric_value():
 
     assert probabilities.shape == (1, 2)
 
+def test_extreme_numeric_outliers():
+    customer = sample_customer.copy()
+
+    customer["tenure"] = 500
+    customer["MonthlyCharges"] = 999999
+    customer["TotalCharges"] = 9999999
+
+    probabilities = model.predict_proba(customer)
+
+    assert probabilities.shape == (1, 2)
+    assert all(pd.notna(probabilities[0]))
+    assert 0 <= probabilities[0][1] <= 1
