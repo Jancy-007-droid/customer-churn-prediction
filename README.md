@@ -120,4 +120,4 @@ PSI monitoring currently compares training and test distributions as a demonstra
 
 10. Repository
 
-GitHub repository: [Add your public repository URL here]
+GitHub repository: https://github.com/Jancy-007-droid/customer-churn-prediction
